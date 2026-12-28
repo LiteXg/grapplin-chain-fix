@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.fix.grapplinchain.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "GrapplinChainRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
