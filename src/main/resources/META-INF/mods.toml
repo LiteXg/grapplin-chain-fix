@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="grapplin_chain_fix"
+version="${file.jarVersion}"
+displayName="Grapplin Chain OOM Fix"
+authors="SCE_10"
+description='''
+Prevents OutOfMemoryError in GrapplinChainRenderer when hooking VS ships.
+'''
+
+[[dependencies.grapplin_chain_fix]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.grapplin_chain_fix]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.grapplin_chain_fix]]
+    modId="create_sa"
+    mandatory=true
+    versionRange="[2.1.5,)"
+    ordering="AFTER"
+    side="CLIENT"
